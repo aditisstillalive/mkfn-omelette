@@ -10,10 +10,10 @@ const RECIPE = `Golden Cheddar & Chive Omelette (1 serving, 20 cm nonstick pan)
 2. Heat pan on medium 1 min. Add butter; when the foam settles (30 s), pour in eggs.
 3. Stir 20 s, then push set edges in and tilt so raw egg fills the gaps, 1 min.
 4. Top still glossy: turn to low, scatter cheese and chives on one half, cover 45 s.
-5. Fold; slide onto a warm plate. About 4 min total with preheat.
+5. Fold; slide onto a warm plate. About 4 min incl. preheat.
 Variations
 - Kimchi melt: fry 40 g chopped, squeezed kimchi in the butter 1 min before the eggs.
-- Miso mushroom: whisk 1 tsp white miso into the eggs instead of salt; fry 50 g mushrooms 3 min in the same pan first, set aside, use as filling.
+- Miso mushroom: fry 50 g sliced mushrooms in the butter 3 min, then add eggs whisked with 1 tsp white miso instead of salt.
 Tips
 - Medium heat, never high: high heat squeezes out water and turns egg rubbery.
 - Plate while the top still shines; it sets on the way.
